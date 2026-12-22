@@ -1,0 +1,10 @@
+{
+  "name": "blocky-short",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/heebo": "^5.3.1",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.187.0"
+  }
+}

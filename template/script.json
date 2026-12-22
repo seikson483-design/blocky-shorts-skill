@@ -1,0 +1,14 @@
+{
+  "config": { "channel": "MY CHANNEL", "handle": "@mychannel", "sign": "2K CLUB", "banner": "מסיבת 2K!", "goal": 2000 },
+  "drop": "reveal",
+  "tail": 1.8,
+  "lines": [
+    { "id": "hook", "text": "בעיר הזאת יש מועדון סודי.", "hl": ["סודי"], "music": "tense", "sfx": ["boom"] },
+    { "id": "rule", "text": "נכנסים רק עם אלפיים מנויים.", "hl": ["אלפיים"], "music": "tense", "sfx": [{ "name": "pop", "word": 3 }] },
+    { "id": "stuck", "text": "ולי? יש רק 1,700.", "hl": ["1,700"], "music": "sad", "sfx": [{ "name": "thump", "word": 3 }] },
+    { "id": "friend", "speaker": "friend", "text": "אחי, אין לך סיכוי!", "hl": ["סיכוי"], "music": "sad" },
+    { "id": "run", "text": "אז התחלתי לרוץ.", "hl": ["לרוץ"], "music": "drive" },
+    { "id": "reveal", "text": "והדלת נפתחה!", "hl": ["נפתחה"], "music": "drive", "sfx": ["boom", "crowd", "sparkle"] },
+    { "id": "cta", "text": "תירשמו, ואולי גם אתם תיכנסו.", "hl": ["תירשמו"], "music": "end", "sfx": ["pop"] }
+  ]
+}
